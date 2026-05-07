@@ -1,0 +1,6 @@
+aiogram==3.13.0
+python-dotenv
+aiosqlite
+qrcode[pil]
+Pillow
+aiohttp
